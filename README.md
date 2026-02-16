@@ -1,6 +1,5 @@
-# LLM Network Agent - Modular AI-Powered Network Configuration Agent
-
-An AI agent that acts as a **Network Engineer**, managing network infrastructure using a **modular architecture of MCP (Model Context Protocol) servers**. Add or remove MCP servers based on your specific needs.
+# LLM Networks Administrator Agent 
+AI agent that acts as a **Network Adiministrator**, managing network infrastructure using a **modular architecture of MCP (Model Context Protocol) servers**. Add or remove MCP servers based on your specific needs.
 
 
 ## 🎯 What It Does
