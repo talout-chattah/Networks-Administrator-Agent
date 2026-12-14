@@ -2,13 +2,13 @@
 AI agent that acts as a **Network Adiministrator**, managing network infrastructure using a **modular architecture of MCP (Model Context Protocol) servers**. Add or remove MCP servers based on your specific needs.
 
 
-## 🎯 What It Does
+## What It Does
 
 Configure and manage network devices (Cisco routers, Linux hosts) in a GNS3 simulation environment using natural language commands through an AI agent.
 
 **Example:** "Change PC3's IP address to 10.0.0.15/24" → Agent allocates IP via IPAM → Updates inventory → Deploys config → Verifies connectivity
 
-## 🏗️ Architecture
+## Architecture
 
 7 MCP servers working together:
 
@@ -23,7 +23,7 @@ Configure and manage network devices (Cisco routers, Linux hosts) in a GNS3 simu
 > [!IMPORTANT]
 > When changing the network topology in GNS3 (adding/removing devices or links), you must **manually modify** `shared/inventory.yaml` to match the new topology.
 
-## 📋 Requirements
+## Requirements
 
 - **Docker** (required)
 - **GNS3** simulation environment
@@ -31,7 +31,7 @@ Configure and manage network devices (Cisco routers, Linux hosts) in a GNS3 simu
 - **Gemini CLI** or Claude Desktop (for AI integration)
 - **Node.js/npm** (for Gemini CLI)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Run Setup Script
 
@@ -41,10 +41,10 @@ chmod +x setup.sh
 ```
 
 This script will:
-- ✅ Check Docker installation
-- ✅ Install Gemini CLI (if needed)
-- ✅ Build and start Docker containers
-- ✅ Generate Gemini settings with all MCP servers
+- Check Docker installation
+- Install Gemini CLI (if needed)
+- Build and start Docker containers
+- Generate Gemini settings with all MCP servers
 
 ### 2. Import GNS3 Project
 
@@ -73,7 +73,7 @@ gemini
 
 Try: *"Show me all devices in the network"* or *"Change PC1 IP to 192.168.1.10/24"*
 
-## ⚠️ Troubleshooting
+## Troubleshooting
 
 **If MCP servers aren't working:**
 
@@ -92,7 +92,7 @@ sudo apt-get update && sudo apt-get install docker.io docker-compose
 ./setup.sh
 ```
 
-## 📚 Documentation
+## Documentation
 
 - **GEMINI.md** - AI agent system prompt and workflow
 - **MCP_SERVERS_GUIDE.md** - Detailed guide for each MCP server
